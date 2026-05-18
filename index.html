@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>buntan（分担）サポート</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="app-icon" aria-hidden="true">🏠</div>
+      <h1>buntan（分担）</h1>
+      <p class="subtitle">バージョン 1.0 以降 ・ iOS 18.0 以上対応</p>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="メインナビゲーション">
+    <ul>
+      <li><a href="#about">アプリ概要</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">お問い合わせ</a></li>
+      <li><a href="privacy.html">プライバシーポリシー</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="container">
+
+      <!-- アプリ概要 -->
+      <section class="section" id="about">
+        <h2 class="section-title">アプリ概要</h2>
+        <div class="card app-overview">
+          <p>
+            <strong>buntan（分担）</strong>は、家族やルームメイトなど小規模グループの
+            家事分担をポイント制で管理する iOS アプリです。
+            タスクを完了するとポイントが加算され、グループ内のランキングで
+            みんなの貢献度を見える化できます。
+          </p>
+          <ul class="feature-list">
+            <li>グループを作成してメンバーを招待</li>
+            <li>家事タスクを登録してポイントを設定</li>
+            <li>タスク完了でポイントを獲得</li>
+            <li>グループ内ランキングで貢献度を可視化</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <h2 class="section-title">よくある質問</h2>
+        <div class="faq-list">
+
+          <details class="faq-item">
+            <summary>グループに参加できません</summary>
+            <div class="faq-answer">
+              <span class="faq-category">グループ</span>
+              <p>グループへの参加には、グループ作成者から共有された<strong>グループID</strong>と<strong>パスワード</strong>が必要です。以下をご確認ください。</p>
+              <ul style="margin-top:8px; padding-left:20px; list-style:disc;">
+                <li>グループIDとパスワードが正確に入力されているか（大文字・小文字を区別します）</li>
+                <li>すでに同じグループに参加済みでないか</li>
+                <li>グループの最大メンバー数に達していないか</li>
+              </ul>
+              <p style="margin-top:8px;">問題が解消しない場合は、グループ作成者に再度IDとパスワードを確認してください。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>グループのパスワードを忘れました</summary>
+            <div class="faq-answer">
+              <span class="faq-category">グループ</span>
+              <p>パスワードはグループ作成者がアプリ内のグループ設定画面から確認できます。グループ作成者に問い合わせてください。</p>
+              <p style="margin-top:8px;">グループ作成者がパスワードを確認できない場合は、グループを削除して再作成することをお勧めします。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>タスクが表示されません</summary>
+            <div class="faq-answer">
+              <span class="faq-category">タスク</span>
+              <p>タスクが表示されない場合、以下をお試しください。</p>
+              <ul style="margin-top:8px; padding-left:20px; list-style:disc;">
+                <li>画面を下に引っ張ってリフレッシュする</li>
+                <li>アプリを一度終了して再起動する</li>
+                <li>インターネット接続が正常かどうか確認する</li>
+                <li>グループへの参加が完了しているか確認する</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>タスクを完了したのにポイントが反映されません</summary>
+            <div class="faq-answer">
+              <span class="faq-category">タスク</span>
+              <p>ポイントの反映には数秒かかる場合があります。しばらく待ってから画面を更新してください。</p>
+              <p style="margin-top:8px;">それでも反映されない場合は、インターネット接続が正常かどうかをご確認ください。接続が不安定な状態でタスクを完了した場合、データの同期が遅れることがあります。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>ランキングがリアルタイムで更新されません</summary>
+            <div class="faq-answer">
+              <span class="faq-category">ランキング</span>
+              <p>ランキングはサーバーとのデータ同期に基づいて更新されます。インターネット接続が不安定な場合、更新が遅延することがあります。</p>
+              <p style="margin-top:8px;">ランキング画面を開き直す、またはアプリを再起動すると最新の情報が反映されます。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>アプリを再インストールしたらデータが消えました</summary>
+            <div class="faq-answer">
+              <span class="faq-category">データ</span>
+              <p>buntan のグループ・タスク・ポイントデータはクラウド（Firebase）に保存されています。再インストール後は、以前のグループIDとパスワードで再度グループに参加することで、データを復元できます。</p>
+              <p style="margin-top:8px;">グループIDとパスワードをお忘れの場合は、グループ作成者にご確認ください。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>フォントサイズを変えたい</summary>
+            <div class="faq-answer">
+              <span class="faq-category">設定</span>
+              <p>buntan は iOS のシステム設定に従ってフォントサイズが変わります。</p>
+              <ol style="margin-top:8px; padding-left:20px; list-style:decimal;">
+                <li>iPhone の「設定」アプリを開く</li>
+                <li>「アクセシビリティ」→「画面表示とテキストサイズ」→「さらに大きな文字」を選択</li>
+                <li>スライダーで文字サイズを調整する</li>
+              </ol>
+              <p style="margin-top:8px;">変更後、buntan を再起動すると新しいフォントサイズが反映されます。</p>
+            </div>
+          </details>
+
+        </div>
+      </section>
+
+      <!-- お問い合わせ -->
+      <section class="section" id="contact">
+        <h2 class="section-title">お問い合わせ</h2>
+        <div class="card contact-card">
+          <p>
+            FAQ で解決しない問題や不具合の報告、ご意見・ご要望は<br>
+            メールにてお気軽にご連絡ください。
+          </p>
+          <a class="contact-link" href="mailto:nao.r.and.d@gmail.com">
+            ✉ nao.r.and.d@gmail.com
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-links">
+        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="mailto:nao.r.and.d@gmail.com">お問い合わせ</a>
+      </p>
+      <p>&copy; 2024 buntan. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
